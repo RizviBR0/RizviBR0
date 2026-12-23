@@ -1,26 +1,28 @@
-[![Designing products. Engineering experiences. Visit Sabbir Rizvi’s portfolio.](assets/rizvi_cover.png)](https://rizvi.pro.bd/)
+![Designing products. Engineering experiences.](assets/rizvi_cover.png)
 
 # Sabbir Hossain Rizvi
 
-I’m a full-stack software engineer and UI/UX designer based in **Dhaka, Bangladesh**. I take web and mobile products from the first Figma prototype through to the interfaces, APIs, and databases they run on.
+**Product Engineer · Co-founder & Head of Engineering at [Arohon](https://arohon.co/about) · Dhaka, Bangladesh**
 
-[Portfolio](https://rizvi.pro.bd/) · [LinkedIn](https://www.linkedin.com/in/sabbirrizvi/) · [Email me](mailto:sabbirh9990@gmail.com)
+I started in UI/UX design and now build web and mobile products. I work mostly with TypeScript, React Native and Next.js, from the first Figma prototype to the APIs and databases behind it.
 
-## Current work
+I’m open to product engineering roles and contract projects. [Email me](mailto:sabbirh9990@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/sabbirrizvi/).
 
-**Arohon** · Co-founder and Head of Engineering<br>
-I lead engineering for a mobility and delivery service in Bangladesh. I build the booking and live tracking features that connect riders with drivers, and the web tools our team uses to verify drivers and manage trips.
+## What I’m building
 
-**Flexpoint** · Co-founder<br>
-I design and build the storefront setup, checkout, and dashboards that creators use to sell digital products and services.
+**Arohon** — I build the rider and driver apps for a ride and delivery service in Bangladesh. One problem I work on is keeping both apps in sync when a driver accepts a trip just as the rider loses signal. I also build the Next.js dashboard our team uses to verify drivers and investigate trips.
+
+**Flexpoint** — I co-founded Flexpoint to help creators sell digital products and services. I design and build the storefront editor, pricing forms and checkout for mobile and desktop.
 
 ## Selected projects
 
-| Project | What you can do |
+| Project | What I worked on |
 | --- | --- |
-| **[Woff Space](https://github.com/RizviBR0/Woff)** | Share files, notes, and code in a room anyone can join with a link or room code. [Woff Space case study](https://rizvi.pro.bd/projects/woff-space) |
-| **[Loome](https://github.com/RizviBR0/loome-client)** | Publish design work, browse other designers’ projects, and give feedback. [Loome case study](https://rizvi.pro.bd/projects/loome) |
-| **[IdeaVault](https://github.com/RizviBR0/ideavault-client)** | Publish a startup idea and discuss it with other founders in a comment thread. [IdeaVault case study](https://rizvi.pro.bd/projects/ideavault) |
+| **[Woff Space](https://woff-three.vercel.app/)** · [Code](https://github.com/RizviBR0/Woff) | Built a Next.js app for sharing files and notes with a four-digit room code. Guests can join without signing up and resume interrupted uploads. |
+| **[Acadentra](https://www.linkedin.com/feed/update/urn:li:activity:7535080300775682048/)** | Worked on exam scheduling and bulk seat assignments with a classmate. Stamford University Bangladesh used our seating plans for three rooms during midterms. |
+| **[Ulala AI](https://www.linkedin.com/feed/update/urn:li:activity:7472324479746981888/)** | Co-built a university Q&A chatbot using retrieval-augmented generation (RAG). LangChain retrieves relevant passages from ChromaDB before the model answers. |
+| **[Loome](https://github.com/RizviBR0/loome-client)** | Built search and REST APIs so designers can find work by color, tool, category or date. |
+| **[IdeaVault](https://github.com/RizviBR0/ideavault-client)** | Built a Next.js dashboard and Node.js APIs for founders to publish ideas and follow feedback across discussions. |
 
 ## Skills & technologies
 

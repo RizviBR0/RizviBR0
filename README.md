@@ -1,118 +1,26 @@
-![Designing products. Engineering experiences.](assets/rizvi_cover.png)
-
 # Sabbir Hossain Rizvi
 
-**Product Engineer · Co-founder & Head of Engineering at [Arohon](https://arohon.co/about) · Dhaka, Bangladesh**
+Full-Stack Product Engineer in Dhaka, Bangladesh. I started in UI/UX design in 2018. These days I spend most of my time in TypeScript, React Native and Next.js.
 
-[Portfolio](https://rizvi.pro.bd/) · [Full-stack development, UI/UX and brand design services](https://rizvi.pro.bd/services) · [Design work on Dribbble](https://dribbble.com/RizviBR0)
+## Code you can inspect
 
-I started in UI/UX design and now build web and mobile products. I work mostly with TypeScript, React Native and Next.js, from the first Figma prototype to the APIs and databases behind it.
+[Woff Space](https://woff-three.vercel.app/) lets people share files and notes without creating an account. Two people could both appear online, yet one had to reload to see a saved edit. I changed the room and note listeners to wait for the session token, then added a test for what happens if someone leaves while the session is still loading.
 
-I’m open to product engineering roles and contract projects. [Email me](mailto:sabbirh9990@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/sabbirrizvi/).
+[Code change](https://github.com/RizviBR0/Woff/commit/0620faeeee42572b69ccfecdd926fb8b7a81cdf7) · [Regression test](https://github.com/RizviBR0/Woff/commit/0620faeeee42572b69ccfecdd926fb8b7a81cdf7#diff-bea4987476a749ce9286c41ff0c57288700ce29542c9d8fed6cd84b58cfbc1ca) · [Release notes](https://github.com/RizviBR0/Woff/blob/main/docs/performance-release-2026-12-13.md)
 
-## What I’m building
+## Products I work on
 
-**Arohon** — I build the rider and driver apps for a ride and delivery service in Bangladesh. One problem I work on is keeping both apps in sync when a driver accepts a trip just as the rider loses signal. I also build the Next.js dashboard our team uses to verify drivers and investigate trips.
+**[Arohon](https://rizvi.pro.bd/projects/arohon)**  
+I co-founded Arohon and lead engineering. I build the [rider app](https://play.google.com/store/apps/details?id=com.arohon.customer), the [driver app](https://play.google.com/store/apps/details?id=com.arohon.driver) and the Next.js dashboard our team uses to investigate trips. One problem I work on is keeping a booking in sync when a phone loses signal.
 
-**Flexpoint** — I co-founded Flexpoint to help creators sell digital products and services. I design and build the storefront editor, pricing forms and checkout for mobile and desktop.
+**[Flexpoint](https://rizvi.pro.bd/projects/flexpoint)**  
+I co-founded Flexpoint and work on storefronts and checkout. A creator can sell a download and a coaching session on the same page. I design and build the steps that get each buyer to the file or the appointment.
 
-## Selected projects
+**[Acadentra](https://www.linkedin.com/feed/update/urn:li:activity:7535080300775682048/)**  
+A teammate and I built a scheduling tool for exams. I worked on the worksheet and bulk seat assignments. Stamford University Bangladesh used our seating plans in three rooms during midterms.
 
-| Project | What I worked on |
-| --- | --- |
-| **[Woff Space](https://woff-three.vercel.app/)** · [Code](https://github.com/RizviBR0/Woff) | Built a Next.js app for sharing files and notes with a four-digit room code. Guests can join without signing up and resume interrupted uploads. |
-| **[Acadentra](https://www.linkedin.com/feed/update/urn:li:activity:7535080300775682048/)** | Worked on exam scheduling and bulk seat assignments with a classmate. Stamford University Bangladesh used our seating plans for three rooms during midterms. |
-| **[Ulala AI](https://www.linkedin.com/feed/update/urn:li:activity:7472324479746981888/)** | Co-built a university Q&A chatbot using retrieval-augmented generation (RAG). LangChain retrieves relevant passages from ChromaDB before the model answers. |
-| **[Loome](https://github.com/RizviBR0/loome-client)** | Built search and REST APIs so designers can find work by color, tool, category or date. |
-| **[IdeaVault](https://github.com/RizviBR0/ideavault-client)** | Built a Next.js dashboard and Node.js APIs for founders to publish ideas and follow feedback across discussions. |
+## Work with me
 
-## Skills & technologies
+I'm open to product engineering roles and selected design and development contracts.
 
-<p>
-  <img src="assets/skills/product-engineering.svg" alt="Product engineering and QA: API design, real-time systems, native Android, and regression testing" />
-  <img src="assets/skills/ai-automation.svg" alt="AI engineering and automation: RAG, tool-calling agents, model tuning, and evaluation" />
-  <img src="assets/skills/cybersecurity.svg" alt="Cybersecurity: network analysis, web testing, and database access control" />
-</p>
-
-**Frontend**<br>
-[![React](assets/skills/react.svg)](https://react.dev/)
-[![Next.js](assets/skills/nextjs.svg)](https://nextjs.org/)
-[![TypeScript](assets/skills/typescript.svg)](https://www.typescriptlang.org/)
-[![JavaScript](assets/skills/javascript.svg)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![HTML5](assets/skills/html5.svg)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](assets/skills/css3.svg)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![Tailwind CSS](assets/skills/tailwindcss.svg)](https://tailwindcss.com/)
-[![shadcn/ui](assets/skills/shadcn-ui.svg)](https://ui.shadcn.com/)
-
-**Mobile**<br>
-[![React Native](assets/skills/react-native.svg)](https://reactnative.dev/)
-[![Expo](assets/skills/expo.svg)](https://expo.dev/)
-[![Kotlin](assets/skills/kotlin.svg)](https://kotlinlang.org/)
-
-**Backend & databases**<br>
-[![Node.js](assets/skills/nodejs.svg)](https://nodejs.org/)
-[![Express.js](assets/skills/express.svg)](https://expressjs.com/)
-[![PostgreSQL](assets/skills/postgresql.svg)](https://www.postgresql.org/)
-[![MongoDB](assets/skills/mongodb.svg)](https://www.mongodb.com/)
-[![Supabase](assets/skills/supabase.svg)](https://supabase.com/)
-[![Firebase](assets/skills/firebase.svg)](https://firebase.google.com/)
-
-**Design & publishing**<br>
-[![Figma](assets/skills/figma.svg)](https://www.figma.com/)
-[![Adobe XD](assets/skills/adobe-xd.svg)](https://helpx.adobe.com/xd/desktop.html)
-[![Webflow](assets/skills/webflow.svg)](https://webflow.com/)
-[![Framer](assets/skills/framer.svg)](https://www.framer.com/)
-[![WordPress](assets/skills/wordpress.svg)](https://wordpress.org/)
-
-**Version control**<br>
-[![Git](assets/skills/git.svg)](https://git-scm.com/)
-[![GitHub](assets/skills/github.svg)](https://github.com/)
-
-<details>
-<summary><strong>Product engineering, design & QA</strong></summary>
-
-- **Delivery** · Software architecture, technical leadership, API design, authentication, third-party integrations.
-- **Mobile & data** · Native Kotlin modules, maps, routing, live location, [real-time sync](https://github.com/RizviBR0/Woff/blob/0761433b7fc9137ebf7f614c199a18dad70005d5/lib/hooks/use-space-realtime.ts), [concurrent note saves](https://github.com/RizviBR0/Woff/blob/0761433b7fc9137ebf7f614c199a18dad70005d5/supabase/migrations/20260930174941_transactional_note_save.sql).
-- **AI for design** · User flows, layout exploration, wireframes, interactive prototypes, UI copy, image and video creation and editing.
-- **Development & testing** · Feature development and refactoring with Codex, debugging from logs, code review, regression tests, usability checks, exploratory, UI, and functional testing.
-
-</details>
-
-<details>
-<summary><strong>AI engineering & automation</strong></summary>
-
-- **Research** · Reusable prompts, source verification, analysis of documents, spreadsheets, and customer feedback.
-- **AI features** · Model APIs for chat, summaries, and structured extraction. Document Q&A with embeddings and retrieval-augmented generation (RAG).
-- **Agents** · Repository instructions, reusable agent workflows, API and MCP tools, event-driven automation, human approvals.
-- **Models** · Local inference, PyTorch training and fine-tuning, evaluation of quality, failures, latency, and cost.
-
-</details>
-
-<details>
-<summary><strong>Cybersecurity</strong></summary>
-
-- **Network & web** · Kali Linux labs, port and service discovery, traffic analysis, SQL injection and cross-site scripting (XSS) testing.
-- **Access control** · Private data handling, agent permissions, [PostgreSQL row-level security](https://github.com/RizviBR0/Woff/blob/0761433b7fc9137ebf7f614c199a18dad70005d5/supabase/migrations/202607230003_optimize_rls_and_indexes.sql).
-
-</details>
-
-<details>
-<summary><strong>More languages & tools</strong></summary>
-
-- **Languages & data** · C, C++, Java, Python, MySQL, pandas, PyTorch
-- **Web** · Django, Redux, Bootstrap, Sass, webpack
-- **Mobile & hardware** · Flutter, Arduino
-- **Design & tooling** · Adobe Illustrator, Adobe Photoshop, Docker, Linux, Postman
-
-</details>
-
-## GitHub activity
-
-<p>
-  <img src="assets/github-activity.svg" alt="GitHub contributions over the last 12 weeks" />
-  <img src="assets/github-languages.svg" alt="Primary languages of my public, non-fork repositories" />
-</p>
-
-![A snake eating squares from my GitHub contribution calendar](assets/contribution-snake.gif)
-
-[Browse my repositories](https://github.com/RizviBR0?tab=repositories)
+[Portfolio](https://rizvi.pro.bd/) · [LinkedIn](https://www.linkedin.com/in/sabbirrizvi/) · [Email](mailto:sabbirh9990@gmail.com)
